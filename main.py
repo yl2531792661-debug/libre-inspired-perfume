@@ -1,6 +1,7 @@
 """Libre-inspired kitchen perfume for a make.fun bounty.
 
 Lavender and orange blossom over musk and vanilla, weighed in grams.
+Revised: every note in grams, patch-test note kept last.
 """
 import os
 
